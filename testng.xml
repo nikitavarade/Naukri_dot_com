@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="NaukriAutomation Suite" verbose="1" parallel="false">
+
+    <!-- Regression Suite -->
+    <test name="Regression Suite">
+        <classes>
+            <class name="runners.RegressionRunner"/>
+        </classes>
+    </test>
+
+    <!-- Smoke Suite -->
+    <test name="Smoke Suite">
+        <classes>
+            <class name="runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
